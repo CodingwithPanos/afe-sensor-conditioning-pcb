@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+# KiCad temporary / backup / cache files
+*-backups/
+*.bak
+*.000
+*.net
+fp-info-cache
+_autosave-*
+EOF
