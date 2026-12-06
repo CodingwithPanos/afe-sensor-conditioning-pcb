@@ -6,4 +6,5 @@ cat << 'EOF' > .gitignore
 *.net
 fp-info-cache
 _autosave-*
+.history/ 
 EOF
