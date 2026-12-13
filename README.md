@@ -1,6 +1,6 @@
 # Analog Front-End (AFE) Sensor Conditioning PCB
 
-A compact 2-layer (23×23 mm) Analog Front-End PCB designed in KiCad for conditioning low-level sensor signals prior to microcontroller ADC sampling (ESP32/STM32).
+A compact 2-layer (36×23 mm) Analog Front-End PCB designed in KiCad for conditioning low-level sensor signals prior to microcontroller ADC sampling (ESP32/STM32).
 
 ## Circuit Architecture
 - **Op-Amp:** LMV358 (SOIC-8, Single-Supply +5V, Rail-to-Rail Output)
